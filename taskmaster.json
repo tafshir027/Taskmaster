@@ -62,48 +62,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-06-19T08:14:57.541Z"
-    },
-    {
-      "id": 12,
-      "text": "password safety",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-19T08:49:14.432Z"
-    },
-    {
-      "id": 13,
-      "text": "website Backup-1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-19T12:35:38.962Z"
-    },
-    {
-      "id": 14,
-      "text": "website-1 -update Plugin",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-19T12:37:16.425Z"
-    },
-    {
-      "id": 15,
-      "text": "Uplaod 28GB",
-      "points": 600,
-      "completed": true,
-      "createdAt": "2026-06-19T12:56:34.535Z"
-    },
-    {
-      "id": 16,
-      "text": "Memory Clean",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-19T13:03:31.501Z"
-    },
-    {
-      "id": 18,
-      "text": "Necessary Apps",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-19T13:07:19.052Z"
     }
   ],
   "rewards": [
@@ -164,7 +122,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 8450,
+  "totalPoints": 7250,
   "nextTid": 323,
   "nextRid": 15
 }
