@@ -1987,62 +1987,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-09-03T15:28:14.829Z"
-    },
-    {
-      "id": 297,
-      "text": "video 3",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-03T15:44:11.373Z"
-    },
-    {
-      "id": 298,
-      "text": "20 min",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-05T16:42:38.955Z"
-    },
-    {
-      "id": 299,
-      "text": "video 20-40",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-05T16:58:51.202Z"
-    },
-    {
-      "id": 301,
-      "text": "Naming variable slide",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-06T15:45:46.879Z"
-    },
-    {
-      "id": 302,
-      "text": "video 40-60",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-06T16:37:58.039Z"
-    },
-    {
-      "id": 303,
-      "text": "order of operation slider",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-06T16:38:25.353Z"
-    },
-    {
-      "id": 304,
-      "text": "video 4",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-06T16:46:57.063Z"
-    },
-    {
-      "id": 305,
-      "text": "video 5",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-06T17:20:24.769Z"
     }
   ],
   "rewards": [
@@ -2103,7 +2047,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 39400,
+  "totalPoints": 38600,
   "nextTid": 323,
   "nextRid": 15
 }
