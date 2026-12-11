@@ -1952,41 +1952,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-08-17T08:41:59.831Z"
-    },
-    {
-      "id": 292,
-      "text": "excel course",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-17T09:17:47.519Z"
-    },
-    {
-      "id": 293,
-      "text": "excel add in wp",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-17T09:18:17.512Z"
-    },
-    {
-      "id": 294,
-      "text": "wp group",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-17T09:20:31.064Z"
-    },
-    {
-      "id": 295,
-      "text": "video 1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-03T14:46:57.289Z"
-    },
-    {
-      "id": 296,
-      "text": "video 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-03T15:28:14.829Z"
     }
   ],
   "rewards": [
@@ -2047,7 +2012,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 38600,
+  "totalPoints": 38100,
   "nextTid": 323,
   "nextRid": 15
 }
