@@ -1140,55 +1140,6 @@
       "points": 200,
       "completed": true,
       "createdAt": "2026-07-22T11:58:20.401Z"
-    },
-    {
-      "id": 175,
-      "text": "color correction",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-07-22T12:38:02.339Z"
-    },
-    {
-      "id": 176,
-      "text": "footage",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-22T12:54:04.634Z"
-    },
-    {
-      "id": 177,
-      "text": "music and voice",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-22T12:54:32.459Z"
-    },
-    {
-      "id": 178,
-      "text": "2 minutes",
-      "points": 400,
-      "completed": true,
-      "createdAt": "2026-07-22T13:42:05.339Z"
-    },
-    {
-      "id": 179,
-      "text": "2 minutes",
-      "points": 400,
-      "completed": true,
-      "createdAt": "2026-07-22T17:24:09.357Z"
-    },
-    {
-      "id": 180,
-      "text": "clip 1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-23T10:06:27.545Z"
-    },
-    {
-      "id": 181,
-      "text": "clip 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-23T10:06:47.890Z"
     }
   ],
   "rewards": [
@@ -1249,7 +1200,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 28510,
+  "totalPoints": 27110,
   "nextTid": 323,
   "nextRid": 15
 }
