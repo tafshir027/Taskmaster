@@ -137,7 +137,7 @@
       "id": 342,
       "text": "remote desktop",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:46:51.303Z"
     }
   ],
@@ -151,7 +151,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 550,
+  "totalPoints": 560,
   "nextTid": 343,
   "nextRid": 16
 }
