@@ -104,48 +104,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-06-19T13:07:19.052Z"
-    },
-    {
-      "id": 19,
-      "text": "video 1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-26T12:49:18.937Z"
-    },
-    {
-      "id": 20,
-      "text": "faq tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-26T14:05:00.401Z"
-    },
-    {
-      "id": 21,
-      "text": "video 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-26T14:05:15.207Z"
-    },
-    {
-      "id": 22,
-      "text": "update tools 1",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-06-26T17:41:48.033Z"
-    },
-    {
-      "id": 24,
-      "text": "update tools 2",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-06-26T17:44:58.160Z"
-    },
-    {
-      "id": 25,
-      "text": "video 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-26T18:33:32.868Z"
     }
   ],
   "rewards": [
@@ -206,7 +164,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 8950,
+  "totalPoints": 8450,
   "nextTid": 323,
   "nextRid": 15
 }
