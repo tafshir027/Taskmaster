@@ -643,27 +643,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-18T07:32:04.895Z"
-    },
-    {
-      "id": 104,
-      "text": "Link Saver",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-18T07:46:25.760Z"
-    },
-    {
-      "id": 105,
-      "text": "R List Presntation",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-18T09:14:38.391Z"
-    },
-    {
-      "id": 106,
-      "text": "Link sever Pro",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-18T09:18:55.089Z"
     }
   ],
   "rewards": [
@@ -724,7 +703,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 19050,
+  "totalPoints": 18750,
   "nextTid": 323,
   "nextRid": 15
 }
