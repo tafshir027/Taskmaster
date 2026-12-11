@@ -144,7 +144,7 @@
       "id": 343,
       "text": "web whatsapp",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:47:36.173Z"
     }
   ],
@@ -158,7 +158,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 560,
+  "totalPoints": 570,
   "nextTid": 344,
   "nextRid": 16
 }
