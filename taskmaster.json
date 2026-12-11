@@ -468,55 +468,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-16T10:46:27.505Z"
-    },
-    {
-      "id": 79,
-      "text": "website Menu Section",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T10:49:32.834Z"
-    },
-    {
-      "id": 80,
-      "text": "cover section",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T11:30:46.537Z"
-    },
-    {
-      "id": 81,
-      "text": "info section",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T11:52:09.798Z"
-    },
-    {
-      "id": 82,
-      "text": "title",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T11:58:52.451Z"
-    },
-    {
-      "id": 83,
-      "text": "faq",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T12:08:19.912Z"
-    },
-    {
-      "id": 84,
-      "text": "learning road map",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T12:11:22.082Z"
-    },
-    {
-      "id": 85,
-      "text": "why choose us",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T12:16:27.055Z"
     }
   ],
   "rewards": [
@@ -577,7 +528,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 17000,
+  "totalPoints": 16300,
   "nextTid": 323,
   "nextRid": 15
 }
