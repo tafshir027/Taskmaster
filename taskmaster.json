@@ -41,6 +41,13 @@
       "points": 10,
       "completed": false,
       "createdAt": "2026-12-11T09:02:01.555Z"
+    },
+    {
+      "id": 329,
+      "text": "clude setup 2",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T09:02:35.339Z"
     }
   ],
   "rewards": [
@@ -54,6 +61,6 @@
     }
   ],
   "totalPoints": 410,
-  "nextTid": 329,
+  "nextTid": 330,
   "nextRid": 16
 }
