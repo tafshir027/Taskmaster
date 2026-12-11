@@ -1,34 +1,5 @@
 {
-  "tasks": [
-    {
-      "id": 1,
-      "text": "Update Points",
-      "points": 6250,
-      "completed": true,
-      "createdAt": "2026-06-15T11:56:48.752Z"
-    },
-    {
-      "id": 2,
-      "text": "Next tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-15T12:02:30.332Z"
-    },
-    {
-      "id": 3,
-      "text": "Amazon kindle Account with verify",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-15T17:54:47.534Z"
-    },
-    {
-      "id": 5,
-      "text": "tools 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-16T10:06:23.728Z"
-    }
-  ],
+  "tasks": [],
   "rewards": [
     {
       "id": 8,
@@ -87,7 +58,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 6650,
+  "totalPoints": 0,
   "nextTid": 323,
   "nextRid": 15
 }
