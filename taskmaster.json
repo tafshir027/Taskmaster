@@ -97,6 +97,13 @@
       "points": 10,
       "completed": true,
       "createdAt": "2026-12-11T09:24:56.212Z"
+    },
+    {
+      "id": 337,
+      "text": "gmail + claude",
+      "points": 20,
+      "completed": false,
+      "createdAt": "2026-12-11T09:26:21.348Z"
     }
   ],
   "rewards": [
@@ -110,6 +117,6 @@
     }
   ],
   "totalPoints": 490,
-  "nextTid": 337,
+  "nextTid": 338,
   "nextRid": 16
 }
