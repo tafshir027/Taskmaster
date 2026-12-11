@@ -69,6 +69,13 @@
       "points": 10,
       "completed": false,
       "createdAt": "2026-12-11T09:15:17.317Z"
+    },
+    {
+      "id": 333,
+      "text": "setup opera",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T09:16:14.292Z"
     }
   ],
   "rewards": [
@@ -82,6 +89,6 @@
     }
   ],
   "totalPoints": 440,
-  "nextTid": 333,
+  "nextTid": 334,
   "nextRid": 16
 }
