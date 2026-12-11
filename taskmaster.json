@@ -39,7 +39,7 @@
       "id": 328,
       "text": "camera charge",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:02:01.555Z"
     },
     {
@@ -193,7 +193,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 690,
+  "totalPoints": 700,
   "nextTid": 349,
   "nextRid": 16
 }
