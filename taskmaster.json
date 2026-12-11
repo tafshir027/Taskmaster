@@ -517,62 +517,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-16T12:16:27.055Z"
-    },
-    {
-      "id": 86,
-      "text": "course",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T12:24:18.285Z"
-    },
-    {
-      "id": 87,
-      "text": "card",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T12:40:41.186Z"
-    },
-    {
-      "id": 88,
-      "text": "update tutorlms",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T13:14:25.080Z"
-    },
-    {
-      "id": 89,
-      "text": "footer faction",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T14:44:17.385Z"
-    },
-    {
-      "id": 90,
-      "text": "Edit Menu Section",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T14:44:40.232Z"
-    },
-    {
-      "id": 91,
-      "text": "collect All Page URL",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T14:45:29.558Z"
-    },
-    {
-      "id": 92,
-      "text": "edit footer",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T15:08:29.471Z"
-    },
-    {
-      "id": 93,
-      "text": "Create Pyplatoons Github",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T15:21:28.537Z"
     }
   ],
   "rewards": [
@@ -633,7 +577,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 17800,
+  "totalPoints": 17000,
   "nextTid": 323,
   "nextRid": 15
 }
