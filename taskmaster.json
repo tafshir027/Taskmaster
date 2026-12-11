@@ -174,41 +174,6 @@
       "points": 300,
       "completed": true,
       "createdAt": "2026-06-27T00:34:23.713Z"
-    },
-    {
-      "id": 31,
-      "text": "elementor Pro",
-      "points": 300,
-      "completed": true,
-      "createdAt": "2026-06-27T19:15:23.788Z"
-    },
-    {
-      "id": 32,
-      "text": "Design Home page",
-      "points": 500,
-      "completed": true,
-      "createdAt": "2026-06-28T06:10:31.040Z"
-    },
-    {
-      "id": 33,
-      "text": "cover",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-28T08:28:17.081Z"
-    },
-    {
-      "id": 34,
-      "text": "header Title",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-28T14:19:57.108Z"
-    },
-    {
-      "id": 35,
-      "text": "card",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-28T14:55:30.545Z"
     }
   ],
   "rewards": [
@@ -269,7 +234,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 10900,
+  "totalPoints": 9500,
   "nextTid": 323,
   "nextRid": 15
 }
