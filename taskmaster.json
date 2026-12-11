@@ -125,6 +125,13 @@
       "points": 10,
       "completed": true,
       "createdAt": "2026-12-11T09:36:15.390Z"
+    },
+    {
+      "id": 341,
+      "text": "marchant",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T09:38:27.480Z"
     }
   ],
   "rewards": [
@@ -138,6 +145,6 @@
     }
   ],
   "totalPoints": 540,
-  "nextTid": 341,
+  "nextTid": 342,
   "nextRid": 16
 }
