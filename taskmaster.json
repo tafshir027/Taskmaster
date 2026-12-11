@@ -797,48 +797,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-19T16:55:00.081Z"
-    },
-    {
-      "id": 126,
-      "text": "Packages",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:04:07.390Z"
-    },
-    {
-      "id": 127,
-      "text": "Scope & Environment",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:21:47.665Z"
-    },
-    {
-      "id": 128,
-      "text": "String Handling",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:35:28.798Z"
-    },
-    {
-      "id": 129,
-      "text": "Data Transformation",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:46:11.622Z"
-    },
-    {
-      "id": 130,
-      "text": "Data Manipulation",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:46:24.575Z"
-    },
-    {
-      "id": 131,
-      "text": "Data Visualization (Base R)",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:47:34.726Z"
     }
   ],
   "rewards": [
@@ -899,7 +857,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 21750,
+  "totalPoints": 21150,
   "nextTid": 323,
   "nextRid": 15
 }
