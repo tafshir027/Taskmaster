@@ -1336,55 +1336,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-24T15:12:29.637Z"
-    },
-    {
-      "id": 204,
-      "text": "clip",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T15:22:09.022Z"
-    },
-    {
-      "id": 205,
-      "text": "slide 1 update",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-24T15:37:39.071Z"
-    },
-    {
-      "id": 206,
-      "text": "slide 2 update",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-24T15:40:49.446Z"
-    },
-    {
-      "id": 207,
-      "text": "slide 3",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-24T15:48:26.592Z"
-    },
-    {
-      "id": 208,
-      "text": "slide 4",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-24T15:54:26.097Z"
-    },
-    {
-      "id": 209,
-      "text": "slide",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-24T16:00:31.442Z"
-    },
-    {
-      "id": 210,
-      "text": "slide 7",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-24T16:07:34.407Z"
     }
   ],
   "rewards": [
@@ -1445,7 +1396,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 31010,
+  "totalPoints": 30610,
   "nextTid": 323,
   "nextRid": 15
 }
