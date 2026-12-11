@@ -130,7 +130,7 @@
       "id": 341,
       "text": "marchant",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:38:27.480Z"
     }
   ],
@@ -144,7 +144,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 540,
+  "totalPoints": 550,
   "nextTid": 342,
   "nextRid": 16
 }
