@@ -158,7 +158,7 @@
       "id": 345,
       "text": "py gmail setup",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:57:56.680Z"
     }
   ],
@@ -172,7 +172,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 580,
+  "totalPoints": 590,
   "nextTid": 346,
   "nextRid": 16
 }
