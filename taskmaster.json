@@ -26,14 +26,6 @@
       "icon": "fas fa-umbrella-beach"
     },
     {
-      "id": 13,
-      "title": "Marayantang",
-      "description": "No description",
-      "pointsRequired": 56400,
-      "claimed": false,
-      "icon": "fas fa-bicycle"
-    },
-    {
       "id": 14,
       "title": "Chapai tour",
       "description": "No description",
