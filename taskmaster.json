@@ -2,14 +2,6 @@
   "tasks": [],
   "rewards": [
     {
-      "id": 8,
-      "title": "Valley of Flowers",
-      "description": "100 USD",
-      "pointsRequired": 200000,
-      "claimed": false,
-      "icon": "fas fa-crown"
-    },
-    {
       "id": 9,
       "title": "Valley of Flower Tickets",
       "description": "8 USD",
