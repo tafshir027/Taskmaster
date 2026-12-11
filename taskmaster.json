@@ -76,6 +76,13 @@
       "points": 10,
       "completed": true,
       "createdAt": "2026-12-11T09:16:14.292Z"
+    },
+    {
+      "id": 334,
+      "text": "gmail 3",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T09:20:37.837Z"
     }
   ],
   "rewards": [
@@ -89,6 +96,6 @@
     }
   ],
   "totalPoints": 460,
-  "nextTid": 334,
+  "nextTid": 335,
   "nextRid": 16
 }
