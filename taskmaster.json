@@ -713,48 +713,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-19T14:51:40.231Z"
-    },
-    {
-      "id": 114,
-      "text": "R Vectors",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T14:51:58.986Z"
-    },
-    {
-      "id": 115,
-      "text": "operators",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T15:12:10.952Z"
-    },
-    {
-      "id": 116,
-      "text": "Arrays",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T15:17:43.674Z"
-    },
-    {
-      "id": 117,
-      "text": "Matrices",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T15:21:41.079Z"
-    },
-    {
-      "id": 118,
-      "text": "Control Statements",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T15:39:50.936Z"
-    },
-    {
-      "id": 119,
-      "text": "Data Frames",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T15:40:11.320Z"
     }
   ],
   "rewards": [
@@ -815,7 +773,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 20550,
+  "totalPoints": 19950,
   "nextTid": 323,
   "nextRid": 15
 }
