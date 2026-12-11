@@ -839,55 +839,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-19T17:47:34.726Z"
-    },
-    {
-      "id": 132,
-      "text": "Data Visualization (ggplot2)",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:51:38.779Z"
-    },
-    {
-      "id": 133,
-      "text": "Statistical Analysis",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:55:16.516Z"
-    },
-    {
-      "id": 134,
-      "text": "Apply Family Functions",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T17:59:13.788Z"
-    },
-    {
-      "id": 135,
-      "text": "Functional Programming",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T18:02:25.789Z"
-    },
-    {
-      "id": 136,
-      "text": "Error Handling & Debugging",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T18:06:33.064Z"
-    },
-    {
-      "id": 137,
-      "text": "Introduction to R Programming",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T18:10:03.818Z"
-    },
-    {
-      "id": 138,
-      "text": "R Fundamentals",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T18:15:04.116Z"
     }
   ],
   "rewards": [
@@ -948,7 +899,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 22450,
+  "totalPoints": 21750,
   "nextTid": 323,
   "nextRid": 15
 }
