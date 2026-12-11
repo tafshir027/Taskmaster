@@ -286,48 +286,6 @@
       "points": 50,
       "completed": true,
       "createdAt": "2026-07-04T07:24:08.763Z"
-    },
-    {
-      "id": 47,
-      "text": "Money Managements",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-04T07:30:03.051Z"
-    },
-    {
-      "id": 48,
-      "text": "download SPSS",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-04T13:20:20.603Z"
-    },
-    {
-      "id": 51,
-      "text": "SPSS Course Outlines",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-07-04T14:09:42.355Z"
-    },
-    {
-      "id": 52,
-      "text": "2 slide",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-04T14:48:06.653Z"
-    },
-    {
-      "id": 55,
-      "text": "Tour Plan Tools",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-07-12T09:35:45.048Z"
-    },
-    {
-      "id": 56,
-      "text": "promte tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-13T16:58:02.918Z"
     }
   ],
   "rewards": [
@@ -388,7 +346,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 14750,
+  "totalPoints": 13950,
   "nextTid": 323,
   "nextRid": 15
 }
