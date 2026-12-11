@@ -1,7 +1,16 @@
 {
   "tasks": [],
-  "rewards": [],
+  "rewards": [
+    {
+      "id": 15,
+      "title": "Chapai tour",
+      "description": "No description",
+      "pointsRequired": 10000,
+      "claimed": false,
+      "icon": "fas fa-umbrella-beach"
+    }
+  ],
   "totalPoints": 0,
   "nextTid": 323,
-  "nextRid": 15
+  "nextRid": 16
 }
