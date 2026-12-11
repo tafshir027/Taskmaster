@@ -53,7 +53,7 @@
       "id": 330,
       "text": "gemini",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:02:44.163Z"
     }
   ],
@@ -67,7 +67,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 410,
+  "totalPoints": 420,
   "nextTid": 331,
   "nextRid": 16
 }
