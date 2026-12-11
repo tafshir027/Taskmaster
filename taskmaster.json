@@ -573,69 +573,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-16T15:21:28.537Z"
-    },
-    {
-      "id": 94,
-      "text": "functional Newsletter",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T15:34:33.781Z"
-    },
-    {
-      "id": 95,
-      "text": "Privacy & Policy Page",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T15:50:02.244Z"
-    },
-    {
-      "id": 96,
-      "text": "Terms and Condition",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T16:01:22.295Z"
-    },
-    {
-      "id": 97,
-      "text": "Refund and Policy",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T16:11:02.740Z"
-    },
-    {
-      "id": 98,
-      "text": "Content Task",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-17T05:41:59.474Z"
-    },
-    {
-      "id": 99,
-      "text": "github upload",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-17T06:34:33.250Z"
-    },
-    {
-      "id": 100,
-      "text": "download vromon Gide",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-17T14:14:21.067Z"
-    },
-    {
-      "id": 101,
-      "text": "QR Scanner",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-17T14:23:39.650Z"
-    },
-    {
-      "id": 102,
-      "text": "copy text",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-18T07:07:52.476Z"
     }
   ],
   "rewards": [
@@ -696,7 +633,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 18650,
+  "totalPoints": 17800,
   "nextTid": 323,
   "nextRid": 15
 }
