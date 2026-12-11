@@ -188,6 +188,13 @@
       "points": 10,
       "completed": false,
       "createdAt": "2026-12-11T10:42:33.593Z"
+    },
+    {
+      "id": 350,
+      "text": "gimble",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T10:42:42.066Z"
     }
   ],
   "rewards": [
@@ -201,6 +208,6 @@
     }
   ],
   "totalPoints": 710,
-  "nextTid": 350,
+  "nextTid": 351,
   "nextRid": 16
 }
