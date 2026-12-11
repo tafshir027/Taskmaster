@@ -370,41 +370,6 @@
       "points": 50,
       "completed": true,
       "createdAt": "2026-07-15T09:52:59.522Z"
-    },
-    {
-      "id": 64,
-      "text": "R presentation",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T13:26:28.700Z"
-    },
-    {
-      "id": 65,
-      "text": "video 1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-15T13:38:37.242Z"
-    },
-    {
-      "id": 66,
-      "text": "video 1 editing",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T13:40:25.764Z"
-    },
-    {
-      "id": 67,
-      "text": "video 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-15T14:34:27.236Z"
-    },
-    {
-      "id": 68,
-      "text": "2 editing",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T14:50:43.533Z"
     }
   ],
   "rewards": [
@@ -465,7 +430,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 15450,
+  "totalPoints": 15100,
   "nextTid": 323,
   "nextRid": 15
 }
