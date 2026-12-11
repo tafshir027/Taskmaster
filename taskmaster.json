@@ -755,48 +755,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-19T15:40:11.320Z"
-    },
-    {
-      "id": 120,
-      "text": "Loops",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T16:10:01.788Z"
-    },
-    {
-      "id": 121,
-      "text": "Type Conversion",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T16:14:25.338Z"
-    },
-    {
-      "id": 122,
-      "text": "Factors",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T16:29:52.721Z"
-    },
-    {
-      "id": 123,
-      "text": "Functions",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T16:37:22.784Z"
-    },
-    {
-      "id": 124,
-      "text": "Date & Time",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T16:47:19.077Z"
-    },
-    {
-      "id": 125,
-      "text": "User Input & Output",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T16:55:00.081Z"
     }
   ],
   "rewards": [
@@ -857,7 +815,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 21150,
+  "totalPoints": 20550,
   "nextTid": 323,
   "nextRid": 15
 }
