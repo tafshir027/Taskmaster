@@ -20,6 +20,13 @@
       "points": 60,
       "completed": true,
       "createdAt": "2026-12-11T09:01:12.851Z"
+    },
+    {
+      "id": 326,
+      "text": "cloth wash",
+      "points": 40,
+      "completed": false,
+      "createdAt": "2026-12-11T09:01:26.675Z"
     }
   ],
   "rewards": [
@@ -33,6 +40,6 @@
     }
   ],
   "totalPoints": 370,
-  "nextTid": 326,
+  "nextTid": 327,
   "nextRid": 16
 }
