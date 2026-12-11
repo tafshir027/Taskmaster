@@ -132,6 +132,13 @@
       "points": 10,
       "completed": true,
       "createdAt": "2026-12-11T09:38:27.480Z"
+    },
+    {
+      "id": 342,
+      "text": "remote desktop",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T09:46:51.303Z"
     }
   ],
   "rewards": [
@@ -145,6 +152,6 @@
     }
   ],
   "totalPoints": 550,
-  "nextTid": 342,
+  "nextTid": 343,
   "nextRid": 16
 }
