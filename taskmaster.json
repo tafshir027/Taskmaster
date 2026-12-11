@@ -46,7 +46,7 @@
       "id": 329,
       "text": "clude setup 2",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:02:35.339Z"
     },
     {
@@ -74,7 +74,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 420,
+  "totalPoints": 430,
   "nextTid": 332,
   "nextRid": 16
 }
