@@ -116,7 +116,7 @@
       "id": 339,
       "text": "tutorialspoint",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:33:13.380Z"
     }
   ],
@@ -130,7 +130,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 520,
+  "totalPoints": 530,
   "nextTid": 340,
   "nextRid": 16
 }
