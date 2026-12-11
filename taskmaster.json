@@ -167,6 +167,13 @@
       "points": 10,
       "completed": true,
       "createdAt": "2026-12-11T10:01:31.840Z"
+    },
+    {
+      "id": 347,
+      "text": "py you",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T10:01:43.814Z"
     }
   ],
   "rewards": [
@@ -180,6 +187,6 @@
     }
   ],
   "totalPoints": 600,
-  "nextTid": 347,
+  "nextTid": 348,
   "nextRid": 16
 }
