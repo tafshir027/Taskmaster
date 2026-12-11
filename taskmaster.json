@@ -1483,48 +1483,6 @@
       "points": 50,
       "completed": true,
       "createdAt": "2026-07-24T17:21:43.903Z"
-    },
-    {
-      "id": 225,
-      "text": "slide",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-24T17:26:35.700Z"
-    },
-    {
-      "id": 226,
-      "text": "github repo",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T17:29:54.231Z"
-    },
-    {
-      "id": 227,
-      "text": "camera money saving tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-25T08:14:00.617Z"
-    },
-    {
-      "id": 228,
-      "text": "SQL Presentation",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-25T15:42:16.454Z"
-    },
-    {
-      "id": 229,
-      "text": "job book collection",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-26T07:13:51.739Z"
-    },
-    {
-      "id": 230,
-      "text": "20",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-07-26T07:41:59.158Z"
     }
   ],
   "rewards": [
@@ -1585,7 +1543,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 32410,
+  "totalPoints": 31760,
   "nextTid": 323,
   "nextRid": 15
 }
