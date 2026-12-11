@@ -1840,62 +1840,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-08-15T17:18:14.089Z"
-    },
-    {
-      "id": 276,
-      "text": "video 1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T13:23:41.944Z"
-    },
-    {
-      "id": 277,
-      "text": "video 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T13:52:30.139Z"
-    },
-    {
-      "id": 278,
-      "text": "video 3",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T14:09:48.840Z"
-    },
-    {
-      "id": 279,
-      "text": "video 4",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T14:10:28.847Z"
-    },
-    {
-      "id": 280,
-      "text": "upload",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T14:46:59.737Z"
-    },
-    {
-      "id": 281,
-      "text": "upload 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T14:52:39.458Z"
-    },
-    {
-      "id": 282,
-      "text": "upload",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T15:16:35.351Z"
-    },
-    {
-      "id": 283,
-      "text": "video 5",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-08-16T15:20:15.380Z"
     }
   ],
   "rewards": [
@@ -1956,7 +1900,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 37300,
+  "totalPoints": 36500,
   "nextTid": 323,
   "nextRid": 15
 }
