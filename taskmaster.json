@@ -328,48 +328,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-13T16:58:02.918Z"
-    },
-    {
-      "id": 57,
-      "text": "password tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-13T17:52:30.872Z"
-    },
-    {
-      "id": 58,
-      "text": "ট্রাভেল ব্লগ পেজ",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T08:20:29.003Z"
-    },
-    {
-      "id": 59,
-      "text": "page 1",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T08:47:16.449Z"
-    },
-    {
-      "id": 61,
-      "text": "প্লেস ২",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T09:25:29.264Z"
-    },
-    {
-      "id": 62,
-      "text": "প্লেস ৩",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T09:52:41.233Z"
-    },
-    {
-      "id": 63,
-      "text": "place 4",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T09:52:59.522Z"
     }
   ],
   "rewards": [
@@ -430,7 +388,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 15100,
+  "totalPoints": 14750,
   "nextTid": 323,
   "nextRid": 15
 }
