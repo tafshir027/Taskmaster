@@ -251,41 +251,6 @@
       "points": 200,
       "completed": true,
       "createdAt": "2026-06-29T12:15:06.536Z"
-    },
-    {
-      "id": 42,
-      "text": "return policy page",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-29T12:15:20.530Z"
-    },
-    {
-      "id": 43,
-      "text": "terms",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-29T12:22:35.123Z"
-    },
-    {
-      "id": 44,
-      "text": "contact",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-29T12:51:21.026Z"
-    },
-    {
-      "id": 45,
-      "text": "2 logo + banner",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-03T09:49:40.334Z"
-    },
-    {
-      "id": 46,
-      "text": "class video",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-04T07:24:08.763Z"
     }
   ],
   "rewards": [
@@ -346,7 +311,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 13950,
+  "totalPoints": 13200,
   "nextTid": 323,
   "nextRid": 15
 }
