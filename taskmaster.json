@@ -664,55 +664,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-18T09:18:55.089Z"
-    },
-    {
-      "id": 107,
-      "text": "Temporary Data Loader",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-18T10:35:38.299Z"
-    },
-    {
-      "id": 108,
-      "text": "Class Presntation",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-18T14:03:45.884Z"
-    },
-    {
-      "id": 109,
-      "text": "Class 1",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-07-18T14:04:01.885Z"
-    },
-    {
-      "id": 110,
-      "text": "Class 2",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-07-18T14:04:13.564Z"
-    },
-    {
-      "id": 111,
-      "text": "indian turist spot tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T08:06:21.433Z"
-    },
-    {
-      "id": 112,
-      "text": "R presentation Homepage Design",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T09:16:19.086Z"
-    },
-    {
-      "id": 113,
-      "text": "R List",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-19T14:51:40.231Z"
     }
   ],
   "rewards": [
@@ -773,7 +724,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 19950,
+  "totalPoints": 19050,
   "nextTid": 323,
   "nextRid": 15
 }
