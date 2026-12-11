@@ -1301,13 +1301,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-24T08:20:54.563Z"
-    },
-    {
-      "id": 199,
-      "text": "clip 100",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T08:34:16.589Z"
     }
   ],
   "rewards": [
@@ -1368,7 +1361,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 30210,
+  "totalPoints": 30110,
   "nextTid": 323,
   "nextRid": 15
 }
