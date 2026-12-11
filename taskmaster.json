@@ -81,7 +81,7 @@
       "id": 334,
       "text": "gmail 3",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:20:37.837Z"
     }
   ],
@@ -95,7 +95,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 460,
+  "totalPoints": 470,
   "nextTid": 335,
   "nextRid": 16
 }
