@@ -27,41 +27,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-06-16T10:06:23.728Z"
-    },
-    {
-      "id": 6,
-      "text": "tools 3",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-17T15:03:44.850Z"
-    },
-    {
-      "id": 7,
-      "text": "tools 4",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-17T15:04:40.785Z"
-    },
-    {
-      "id": 8,
-      "text": "tools 5",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-17T16:32:51.831Z"
-    },
-    {
-      "id": 9,
-      "text": "Paper Collection",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-06-19T07:51:35.667Z"
-    },
-    {
-      "id": 10,
-      "text": "Link Bookmark Tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-06-19T08:14:57.541Z"
     }
   ],
   "rewards": [
@@ -122,7 +87,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 7250,
+  "totalPoints": 6650,
   "nextTid": 323,
   "nextRid": 15
 }
