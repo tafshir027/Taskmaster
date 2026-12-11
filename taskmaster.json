@@ -2,14 +2,6 @@
   "tasks": [],
   "rewards": [
     {
-      "id": 11,
-      "title": "Hotel Day 1",
-      "description": "5 USD",
-      "pointsRequired": 56000,
-      "claimed": false,
-      "icon": "fas fa-coffee"
-    },
-    {
       "id": 12,
       "title": "Tour",
       "description": "46400",
