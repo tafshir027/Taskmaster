@@ -165,7 +165,7 @@
       "id": 346,
       "text": "py web",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T10:01:31.840Z"
     }
   ],
@@ -179,7 +179,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 590,
+  "totalPoints": 600,
   "nextTid": 347,
   "nextRid": 16
 }
