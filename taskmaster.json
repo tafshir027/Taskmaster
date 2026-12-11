@@ -2173,14 +2173,6 @@
   ],
   "rewards": [
     {
-      "id": 7,
-      "title": "Kolkata Hotel",
-      "description": "7 USD",
-      "pointsRequired": 30000,
-      "claimed": true,
-      "icon": "fas fa-rocket"
-    },
-    {
       "id": 8,
       "title": "Valley of Flowers",
       "description": "100 USD",
