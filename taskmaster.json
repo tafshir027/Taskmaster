@@ -1574,34 +1574,6 @@
       "points": 50,
       "completed": true,
       "createdAt": "2026-07-26T09:12:26.237Z"
-    },
-    {
-      "id": 238,
-      "text": "R Course with Excel",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-26T09:26:49.439Z"
-    },
-    {
-      "id": 239,
-      "text": "R course Outlines",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-26T09:33:18.670Z"
-    },
-    {
-      "id": 240,
-      "text": "R problems",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-26T09:52:56.287Z"
-    },
-    {
-      "id": 241,
-      "text": "Complete R Setup Guide",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-26T10:21:51.225Z"
     }
   ],
   "rewards": [
@@ -1662,7 +1634,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 33120,
+  "totalPoints": 32720,
   "nextTid": 323,
   "nextRid": 15
 }
