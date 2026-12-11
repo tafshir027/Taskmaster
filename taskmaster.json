@@ -405,69 +405,6 @@
       "points": 50,
       "completed": true,
       "createdAt": "2026-07-15T14:50:43.533Z"
-    },
-    {
-      "id": 70,
-      "text": "R slide",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-15T15:21:21.496Z"
-    },
-    {
-      "id": 71,
-      "text": "Link Manager",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T08:56:52.847Z"
-    },
-    {
-      "id": 72,
-      "text": "update website",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T09:58:44.270Z"
-    },
-    {
-      "id": 73,
-      "text": "design pyplatoons",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T10:05:58.008Z"
-    },
-    {
-      "id": 74,
-      "text": "create html website",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T10:06:13.354Z"
-    },
-    {
-      "id": 75,
-      "text": "update & Backup pyplatoons",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T10:14:37.479Z"
-    },
-    {
-      "id": 76,
-      "text": "R Programming Cheatsheet",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T10:39:04.546Z"
-    },
-    {
-      "id": 77,
-      "text": "R course outlines",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T10:41:09.083Z"
-    },
-    {
-      "id": 78,
-      "text": "R Course outline web tools",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-16T10:46:27.505Z"
     }
   ],
   "rewards": [
@@ -528,7 +465,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 16300,
+  "totalPoints": 15450,
   "nextTid": 323,
   "nextRid": 15
 }
