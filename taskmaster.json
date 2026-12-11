@@ -60,7 +60,7 @@
       "id": 331,
       "text": "ad email 2",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:04:38.173Z"
     }
   ],
@@ -74,7 +74,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 430,
+  "totalPoints": 440,
   "nextTid": 332,
   "nextRid": 16
 }
