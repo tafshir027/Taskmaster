@@ -6,6 +6,13 @@
       "points": 10,
       "completed": false,
       "createdAt": "2026-12-11T08:54:41.179Z"
+    },
+    {
+      "id": 324,
+      "text": "30 gb",
+      "points": 300,
+      "completed": false,
+      "createdAt": "2026-12-11T08:59:57.138Z"
     }
   ],
   "rewards": [
@@ -19,6 +26,6 @@
     }
   ],
   "totalPoints": 0,
-  "nextTid": 324,
+  "nextTid": 325,
   "nextRid": 16
 }
