@@ -1245,62 +1245,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-07-23T12:44:21.979Z"
-    },
-    {
-      "id": 191,
-      "text": "Upload 1GB",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T07:00:22.704Z"
-    },
-    {
-      "id": 192,
-      "text": "Upload 1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T07:06:33.102Z"
-    },
-    {
-      "id": 193,
-      "text": "upload 1GB",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T07:13:01.855Z"
-    },
-    {
-      "id": 194,
-      "text": "Footage Color 1",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T07:13:50.415Z"
-    },
-    {
-      "id": 195,
-      "text": "clip color",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T07:44:24.673Z"
-    },
-    {
-      "id": 196,
-      "text": "upload 1g  b",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T07:56:51.843Z"
-    },
-    {
-      "id": 197,
-      "text": "clip",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T08:02:46.627Z"
-    },
-    {
-      "id": 198,
-      "text": "clip 2",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-07-24T08:20:54.563Z"
     }
   ],
   "rewards": [
@@ -1361,7 +1305,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 30110,
+  "totalPoints": 29310,
   "nextTid": 323,
   "nextRid": 15
 }
