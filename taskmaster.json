@@ -32,7 +32,7 @@
       "id": 327,
       "text": "watch charge",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:01:47.498Z"
     },
     {
@@ -193,7 +193,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 700,
+  "totalPoints": 710,
   "nextTid": 349,
   "nextRid": 16
 }
