@@ -104,6 +104,13 @@
       "points": 20,
       "completed": false,
       "createdAt": "2026-12-11T09:26:21.348Z"
+    },
+    {
+      "id": 338,
+      "text": "c panel",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T09:30:26.909Z"
     }
   ],
   "rewards": [
@@ -117,6 +124,6 @@
     }
   ],
   "totalPoints": 490,
-  "nextTid": 338,
+  "nextTid": 339,
   "nextRid": 16
 }
