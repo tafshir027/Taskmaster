@@ -181,6 +181,13 @@
       "points": 80,
       "completed": true,
       "createdAt": "2026-12-11T10:14:50.374Z"
+    },
+    {
+      "id": 349,
+      "text": "powerbank",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T10:42:33.593Z"
     }
   ],
   "rewards": [
@@ -194,6 +201,6 @@
     }
   ],
   "totalPoints": 710,
-  "nextTid": 349,
+  "nextTid": 350,
   "nextRid": 16
 }
