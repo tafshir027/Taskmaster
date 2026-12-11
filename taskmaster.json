@@ -34,6 +34,13 @@
       "points": 10,
       "completed": false,
       "createdAt": "2026-12-11T09:01:47.498Z"
+    },
+    {
+      "id": 328,
+      "text": "camera charge",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-11T09:02:01.555Z"
     }
   ],
   "rewards": [
@@ -47,6 +54,6 @@
     }
   ],
   "totalPoints": 410,
-  "nextTid": 328,
+  "nextTid": 329,
   "nextRid": 16
 }
