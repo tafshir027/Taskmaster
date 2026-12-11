@@ -95,7 +95,7 @@
       "id": 336,
       "text": "youtube stdio",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-11T09:24:56.212Z"
     }
   ],
@@ -109,7 +109,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 480,
+  "totalPoints": 490,
   "nextTid": 337,
   "nextRid": 16
 }
