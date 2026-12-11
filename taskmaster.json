@@ -8,14 +8,6 @@
       "pointsRequired": 46400,
       "claimed": false,
       "icon": "fas fa-umbrella-beach"
-    },
-    {
-      "id": 14,
-      "title": "Chapai tour",
-      "description": "No description",
-      "pointsRequired": 52000,
-      "claimed": false,
-      "icon": "fas fa-gift"
     }
   ],
   "totalPoints": 0,
