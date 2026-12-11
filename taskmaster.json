@@ -2227,9 +2227,17 @@
       "pointsRequired": 56400,
       "claimed": false,
       "icon": "fas fa-bicycle"
+    },
+    {
+      "id": 14,
+      "title": "Chapai tour",
+      "description": "No description",
+      "pointsRequired": 52000,
+      "claimed": false,
+      "icon": "fas fa-gift"
     }
   ],
   "totalPoints": 42000,
   "nextTid": 323,
-  "nextRid": 14
+  "nextRid": 15
 }
