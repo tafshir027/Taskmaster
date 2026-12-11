@@ -1525,55 +1525,6 @@
       "points": 200,
       "completed": true,
       "createdAt": "2026-07-26T07:41:59.158Z"
-    },
-    {
-      "id": 231,
-      "text": "Arithmetics operators",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-26T07:59:45.631Z"
-    },
-    {
-      "id": 232,
-      "text": "vectors",
-      "points": 10,
-      "completed": true,
-      "createdAt": "2026-07-26T07:59:56.902Z"
-    },
-    {
-      "id": 233,
-      "text": "Basic output",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-26T08:11:48.728Z"
-    },
-    {
-      "id": 234,
-      "text": "list",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-26T08:19:28.595Z"
-    },
-    {
-      "id": 235,
-      "text": "data frame",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-26T08:28:09.014Z"
-    },
-    {
-      "id": 236,
-      "text": "condition",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-26T09:05:43.163Z"
-    },
-    {
-      "id": 237,
-      "text": "readline",
-      "points": 50,
-      "completed": true,
-      "createdAt": "2026-07-26T09:12:26.237Z"
     }
   ],
   "rewards": [
@@ -1634,7 +1585,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 32720,
+  "totalPoints": 32410,
   "nextTid": 323,
   "nextRid": 15
 }
