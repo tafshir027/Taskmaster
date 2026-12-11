@@ -2043,69 +2043,6 @@
       "points": 100,
       "completed": true,
       "createdAt": "2026-09-06T17:20:24.769Z"
-    },
-    {
-      "id": 306,
-      "text": "video 6",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-07T15:31:58.823Z"
-    },
-    {
-      "id": 307,
-      "text": "upload 2 videos",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-09-07T15:34:00.885Z"
-    },
-    {
-      "id": 308,
-      "text": "upload 2",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-09-07T15:44:05.577Z"
-    },
-    {
-      "id": 309,
-      "text": "data types slider",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-07T15:48:13.012Z"
-    },
-    {
-      "id": 310,
-      "text": "upload 2",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-09-07T16:17:49.400Z"
-    },
-    {
-      "id": 311,
-      "text": "upload 2",
-      "points": 200,
-      "completed": true,
-      "createdAt": "2026-09-07T16:38:15.384Z"
-    },
-    {
-      "id": 312,
-      "text": "data analysis slider",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-08T13:30:14.926Z"
-    },
-    {
-      "id": 313,
-      "text": "slider upload",
-      "points": 100,
-      "completed": true,
-      "createdAt": "2026-09-08T13:43:28.462Z"
-    },
-    {
-      "id": 314,
-      "text": "use 50 GB",
-      "points": 500,
-      "completed": true,
-      "createdAt": "2026-09-24T12:58:35.408Z"
     }
   ],
   "rewards": [
@@ -2166,7 +2103,7 @@
       "icon": "fas fa-gift"
     }
   ],
-  "totalPoints": 41100,
+  "totalPoints": 39400,
   "nextTid": 323,
   "nextRid": 15
 }
