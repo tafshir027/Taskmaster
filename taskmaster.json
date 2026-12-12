@@ -300,6 +300,13 @@
       "points": 10,
       "completed": false,
       "createdAt": "2026-12-12T11:43:45.703Z"
+    },
+    {
+      "id": 366,
+      "text": "srt",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-12T11:47:43.766Z"
     }
   ],
   "rewards": [
@@ -313,6 +320,6 @@
     }
   ],
   "totalPoints": 2600,
-  "nextTid": 366,
+  "nextTid": 367,
   "nextRid": 16
 }
