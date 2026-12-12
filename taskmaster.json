@@ -202,6 +202,13 @@
       "points": 60,
       "completed": true,
       "createdAt": "2026-12-12T05:27:06.070Z"
+    },
+    {
+      "id": 352,
+      "text": "notion setup",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-12T05:27:55.461Z"
     }
   ],
   "rewards": [
@@ -215,6 +222,6 @@
     }
   ],
   "totalPoints": 780,
-  "nextTid": 352,
+  "nextTid": 353,
   "nextRid": 16
 }
