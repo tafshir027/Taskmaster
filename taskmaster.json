@@ -305,7 +305,7 @@
       "id": 366,
       "text": "srt",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-12T11:47:43.766Z"
     }
   ],
@@ -319,7 +319,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 2600,
+  "totalPoints": 2610,
   "nextTid": 367,
   "nextRid": 16
 }
