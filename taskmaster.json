@@ -286,6 +286,13 @@
       "points": 300,
       "completed": true,
       "createdAt": "2026-12-12T11:40:08.015Z"
+    },
+    {
+      "id": 364,
+      "text": "update theme plugin",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-12T11:43:38.101Z"
     }
   ],
   "rewards": [
@@ -299,6 +306,6 @@
     }
   ],
   "totalPoints": 2590,
-  "nextTid": 364,
+  "nextTid": 365,
   "nextRid": 16
 }
