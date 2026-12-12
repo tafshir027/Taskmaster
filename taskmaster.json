@@ -216,6 +216,13 @@
       "points": 350,
       "completed": true,
       "createdAt": "2026-12-12T05:33:59.820Z"
+    },
+    {
+      "id": 354,
+      "text": "video 2",
+      "points": 560,
+      "completed": false,
+      "createdAt": "2026-12-12T05:37:31.085Z"
     }
   ],
   "rewards": [
@@ -229,6 +236,6 @@
     }
   ],
   "totalPoints": 1140,
-  "nextTid": 354,
+  "nextTid": 355,
   "nextRid": 16
 }
