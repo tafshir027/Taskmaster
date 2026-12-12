@@ -256,7 +256,7 @@
       "id": 359,
       "text": "clude",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-12T07:59:57.416Z"
     }
   ],
@@ -270,7 +270,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 2000,
+  "totalPoints": 2010,
   "nextTid": 360,
   "nextRid": 16
 }
