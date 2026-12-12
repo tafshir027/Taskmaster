@@ -321,6 +321,13 @@
       "points": 10,
       "completed": true,
       "createdAt": "2026-12-12T11:51:58.086Z"
+    },
+    {
+      "id": 370,
+      "text": "plugins",
+      "points": 190,
+      "completed": false,
+      "createdAt": "2026-12-12T12:03:57.779Z"
     }
   ],
   "rewards": [
@@ -334,6 +341,6 @@
     }
   ],
   "totalPoints": 2640,
-  "nextTid": 370,
+  "nextTid": 371,
   "nextRid": 16
 }
