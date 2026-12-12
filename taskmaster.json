@@ -223,6 +223,13 @@
       "points": 560,
       "completed": true,
       "createdAt": "2026-12-12T05:37:31.085Z"
+    },
+    {
+      "id": 355,
+      "text": "স্ক্রিপ্ট",
+      "points": 40,
+      "completed": false,
+      "createdAt": "2026-12-12T05:51:50.296Z"
     }
   ],
   "rewards": [
@@ -236,6 +243,6 @@
     }
   ],
   "totalPoints": 1700,
-  "nextTid": 355,
+  "nextTid": 356,
   "nextRid": 16
 }
