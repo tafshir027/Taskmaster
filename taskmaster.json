@@ -228,7 +228,7 @@
       "id": 355,
       "text": "স্ক্রিপ্ট",
       "points": 40,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-12T05:51:50.296Z"
     }
   ],
@@ -242,7 +242,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 1700,
+  "totalPoints": 1740,
   "nextTid": 356,
   "nextRid": 16
 }
