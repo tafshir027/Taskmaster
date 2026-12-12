@@ -291,7 +291,7 @@
       "id": 364,
       "text": "update theme plugin",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-12T11:43:38.101Z"
     },
     {
@@ -312,7 +312,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 2590,
+  "totalPoints": 2600,
   "nextTid": 366,
   "nextRid": 16
 }
