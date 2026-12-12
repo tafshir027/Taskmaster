@@ -207,7 +207,7 @@
       "id": 352,
       "text": "notion setup",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-12T05:27:55.461Z"
     }
   ],
@@ -221,7 +221,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 780,
+  "totalPoints": 790,
   "nextTid": 353,
   "nextRid": 16
 }
