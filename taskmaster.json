@@ -214,7 +214,7 @@
       "id": 353,
       "text": "class 1",
       "points": 350,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-12T05:33:59.820Z"
     }
   ],
@@ -228,7 +228,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 790,
+  "totalPoints": 1140,
   "nextTid": 354,
   "nextRid": 16
 }
