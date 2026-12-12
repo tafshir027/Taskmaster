@@ -342,6 +342,13 @@
       "points": 170,
       "completed": true,
       "createdAt": "2026-12-12T18:06:44.944Z"
+    },
+    {
+      "id": 373,
+      "text": "count",
+      "points": 200,
+      "completed": false,
+      "createdAt": "2026-12-12T18:12:03.447Z"
     }
   ],
   "rewards": [
@@ -355,6 +362,6 @@
     }
   ],
   "totalPoints": 3180,
-  "nextTid": 373,
+  "nextTid": 374,
   "nextRid": 16
 }
