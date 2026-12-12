@@ -307,6 +307,13 @@
       "points": 10,
       "completed": true,
       "createdAt": "2026-12-12T11:47:43.766Z"
+    },
+    {
+      "id": 367,
+      "text": "cluade remotion setup",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-12T11:48:06.335Z"
     }
   ],
   "rewards": [
@@ -320,6 +327,6 @@
     }
   ],
   "totalPoints": 2610,
-  "nextTid": 367,
+  "nextTid": 368,
   "nextRid": 16
 }
