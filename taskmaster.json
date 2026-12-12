@@ -195,6 +195,13 @@
       "points": 10,
       "completed": false,
       "createdAt": "2026-12-11T10:42:42.066Z"
+    },
+    {
+      "id": 351,
+      "text": "scripts",
+      "points": 60,
+      "completed": false,
+      "createdAt": "2026-12-12T05:27:06.070Z"
     }
   ],
   "rewards": [
@@ -208,6 +215,6 @@
     }
   ],
   "totalPoints": 710,
-  "nextTid": 351,
+  "nextTid": 352,
   "nextRid": 16
 }
