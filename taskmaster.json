@@ -312,7 +312,7 @@
       "id": 367,
       "text": "cluade remotion setup",
       "points": 10,
-      "completed": false,
+      "completed": true,
       "createdAt": "2026-12-12T11:48:06.335Z"
     }
   ],
@@ -326,7 +326,7 @@
       "icon": "fas fa-umbrella-beach"
     }
   ],
-  "totalPoints": 2610,
+  "totalPoints": 2620,
   "nextTid": 368,
   "nextRid": 16
 }
