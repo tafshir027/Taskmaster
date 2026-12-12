@@ -237,6 +237,13 @@
       "points": 240,
       "completed": true,
       "createdAt": "2026-12-12T07:44:57.922Z"
+    },
+    {
+      "id": 357,
+      "text": "text copy",
+      "points": 10,
+      "completed": false,
+      "createdAt": "2026-12-12T07:48:40.367Z"
     }
   ],
   "rewards": [
@@ -250,6 +257,6 @@
     }
   ],
   "totalPoints": 1980,
-  "nextTid": 357,
+  "nextTid": 358,
   "nextRid": 16
 }
