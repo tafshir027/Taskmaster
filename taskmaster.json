@@ -328,6 +328,13 @@
       "points": 190,
       "completed": true,
       "createdAt": "2026-12-12T12:03:57.779Z"
+    },
+    {
+      "id": 371,
+      "text": "sum",
+      "points": 180,
+      "completed": false,
+      "createdAt": "2026-12-12T18:02:08.759Z"
     }
   ],
   "rewards": [
@@ -341,6 +348,6 @@
     }
   ],
   "totalPoints": 2830,
-  "nextTid": 371,
+  "nextTid": 372,
   "nextRid": 16
 }
